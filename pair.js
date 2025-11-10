@@ -518,7 +518,7 @@ socket.downloadAndSaveMediaMessage = async(message, filename, attachExtension = 
         buttons: templateButtons,
         headerType: 1,
         viewOnce: true,
-        image: { url: "https://i.ibb.co/TDgzTB29/SulaMd.png" },
+        image: { url: "https://files.catbox.moe/mkcgyp.jpg" },
         caption: `ʀᴀᴠɪʏᴀ ᴍᴅ ᴀʟɪᴠʀ ɴᴏᴡ\n\n${captionText}`,
     }, { quoted: msg });
 
@@ -719,7 +719,7 @@ socket.downloadAndSaveMediaMessage = async(message, filename, attachExtension = 
       .map(font => `*${font.name}:*\n${font.result}`)
       .join("\n\n");
 
-    const finalMessage = `🎨 *Fancy Fonts Converter*\n\n${fontList}\n\n_𝐏𝙾𝚆𝙴𝚁𝙳 𝐁𝚈 𝐒𝚄𝙻𝙰 𝐌𝙳_`;
+    const finalMessage = `🎨 *Fancy Fonts Converter*\n\n${fontList}\n\n_ᴘᴏᴡᴇʀᴅ ʙʏ ʀᴀᴠɪʏᴀ-ᴍᴅ_`;
 
     await socket.sendMessage(sender, {
       text: finalMessage
@@ -1270,7 +1270,7 @@ async function EmpirePair(number, res) {
                     await socket.sendMessage(userJid, {
                         image: { url: config.RCD_IMAGE_PATH },
                         caption: formatMessage(
-                            '💥ᴡᴇʟᴄᴏᴍᴇ ᴛᴏ ʀᴀᴠɪʏᴀ ᴍᴅ ꜰʀᴇᴇ ʙᴏᴛ',
+                            '💥ᴡᴇʟᴄᴏᴍᴇ ᴛᴏ ʀᴀᴠɪʏᴀ ᴍᴅ ꜰʀᴇᴇ ʙᴏᴛ💥',
                             `✅ Successfully connected!\n\n🔢 Number: ${sanitizedNumber}\n`,
                             'ʀᴀᴠɪʏᴀ ᴍᴅ ꜰʀᴇᴇ ʙᴏᴛ'
                         )

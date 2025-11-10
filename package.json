@@ -1,7 +1,7 @@
 {
-  "name": "ʀᴀᴠɪʏᴀ-ᴍᴅ",
+  "name": "RAVIYA-MDI",
   "version": "1.0.0",
-  "description": "ʀᴀᴠɪʏᴀ-ᴍᴅ ᴡʜᴀᴛꜱᴀᴘᴘ ʙᴏᴛ",
+  "description": "RAVIYA-MD WhatsApp Bot with Multi-Number Support",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
@@ -36,6 +36,6 @@
     "baileys",
     "sula-md"
   ],
-  "author": "ɴᴏᴡᴛʏ ʀᴀᴠɪʏᴀ",
-  "license": "MIT"
+  "author": "RAVIYA-MD",
+  "license": "OWNER-RAVIYA-MD-MINI"
 }
